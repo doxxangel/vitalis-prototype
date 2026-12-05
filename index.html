@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vitalis Innovation assistant – prototype</title>
+  <meta name="description" content="Prototype: an assistant that helps family members find Vitalis care innovations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#" data-action="home" aria-label="Back to start">
+        <svg class="logo" width="163" height="47" viewBox="0 0 163 47" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M33.621 9.043c0-3.289-2.676-5.968-5.96-5.968s-5.958 2.68-5.958 5.968 2.675 5.968 5.959 5.968 5.959-2.68 5.959-5.968m-14.988 0C18.633 4.045 22.67 0 27.662 0c4.982 0 9.029 4.045 9.029 9.043s-4.039 9.042-9.03 9.042-9.028-4.044-9.028-9.042m73.464 5.516h-5.705V10.16h5.705zm0 20.46h-5.705V16.968h5.705zm-8.2-18.052L77.502 34.42a.91.91 0 0 1-.853.6H73.57a.9.9 0 0 1-.853-.6l-6.403-17.453h5.278c.394 0 .747.255.87.633l2.487 7.802c.058.172.296.172.345 0L77.75 17.6a.92.92 0 0 1 .87-.64h5.278zm18.739 18.053h2.848v-5.705h-1.806c-.763 0-1.149-.387-1.149-1.151v-6.799h2.955v-4.39h-2.955v-4.611h-5.704v4.611h-1.708v4.39h1.707v8.122c0 1.464.485 2.746 1.462 3.864.976 1.11 2.429 1.669 4.35 1.669m33.055 0h-3.029c-1.929 0-3.374-.56-4.351-1.67-.976-1.117-1.461-2.4-1.461-3.863V10.17h5.705v17.995c0 .764.386 1.15 1.149 1.15h1.987zm3.086-20.461h5.705V10.16h-5.705zm0 20.46h5.705V16.968h-5.705zm-14.898 0h-5.557v-1.578c-.599.6-1.215 1.036-1.822 1.307-.616.263-1.396.403-2.348.403-1.88 0-3.373-.559-4.49-1.669-1.092-1.093-1.633-2.556-1.633-4.39 0-1.528.541-2.819 1.633-3.863s2.701-1.57 4.835-1.57h3.685v-.485c0-.839-.221-1.43-.665-1.792-.443-.362-1.157-.543-2.158-.543-.846 0-1.634.271-2.356.806a.92.92 0 0 1-1.198-.074l-2.947-2.951c.952-.954 1.921-1.62 2.922-2.006.993-.387 2.282-.576 3.858-.576 5.491 0 8.241 2.261 8.241 6.79zm-5.697-7.077v-.485h-2.717c-1.321 0-1.986.51-1.986 1.529 0 .468.172.838.525 1.118q.517.42 1.527.419c.854 0 1.543-.222 2.052-.666.402-.37.599-1.011.599-1.915m42.396 5.64c1.535-1.07 2.298-2.648 2.298-4.736 0-1.578-.476-2.877-1.42-3.913-.944-1.02-2.347-1.62-4.227-1.808l-2.889-.28c-.813-.09-1.215-.444-1.215-1.044q-.002-.384.451-.732c.304-.23.772-.345 1.396-.345 1.502 0 2.643.23 3.423.699a.91.91 0 0 0 1.108-.148l2.946-2.951c-1.526-1.538-3.989-2.302-7.371-2.302-2.019 0-3.767.543-5.236 1.636-1.47 1.093-2.209 2.614-2.209 4.562 0 3.272 1.806 5.089 5.426 5.434l2.889.28q1.355.136 1.355 1.183c0 .436-.255.748-.78.938-.517.189-1.067.279-1.65.279-1.65 0-2.979-.354-3.981-1.077a.91.91 0 0 0-1.165.107l-3.095 3.1a8.4 8.4 0 0 0 2.692 1.849c.985.419 1.855.666 2.594.748q1.11.123 2.848.123 3.522 0 5.812-1.603M52.114 20.066a10.46 10.46 0 0 0-7.47-3.091c-2.831 0-5.54 1.183-7.543 3.19l-8.66 8.672a1.1 1.1 0 0 1-1.55 0l-8.767-8.771c-4.112-4.12-10.802-4.12-14.915 0L0 23.273l9.579 9.593 10.622 10.637a10.46 10.46 0 0 0 7.46 3.091c2.816 0 5.468-1.101 7.462-3.09l20.2-20.231zm-46.738 2.17c2.914-2.919 7.659-2.919 10.58 0l9.539 9.552-.952.954c-1.445 1.446-3.407 2.301-5.45 2.277a7.43 7.43 0 0 1-5.221-2.195l-9.538-9.553zM32.948 41.34a7.43 7.43 0 0 1-5.286 2.195 7.43 7.43 0 0 1-5.286-2.195l-3.243-3.247h.033c2.816 0 5.467-1.101 7.453-3.09l12.657-12.677c1.445-1.447 3.407-2.302 5.45-2.277a7.4 7.4 0 0 1 5.213 2.195l1.042 1.044z"/></svg>
+        <span class="divider" aria-hidden="true"></span>
+        <span class="product">Innovation assistant</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-link" data-action="all">All innovations</button>
+        <button class="nav-link" data-action="how">How it works</button>
+        <button class="nav-link" data-action="contact">Contact</button>
+        <button class="text-size" id="textSize" aria-pressed="false">
+          <span class="a-small" aria-hidden="true">A</span><span class="a-big" aria-hidden="true">A</span>
+          <span class="label">Larger text</span>
+        </button>
+      </nav>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V6C1200 20 960 18 720 9C480 0 240 2 0 14Z" fill="currentColor"/></svg>
+  </header>
+
+  <main id="main">
+    <!-- START VIEW -->
+    <section id="startView" class="start">
+      <span class="eyebrow"><i data-icon="sparkles"></i>Your guide to Vitalis care innovations</span>
+      <h1>What is your loved one struggling with?</h1>
+      <p class="lead">Tell us in your own words. The assistant finds which Vitalis innovations can help, who they are suited for and how you can try them.</p>
+
+      <form class="composer composer--hero" data-composer>
+        <label class="sr-only" for="startInput">Describe what your loved one struggles with</label>
+        <input id="startInput" type="text" autocomplete="off" placeholder="Describe what your loved one struggles with…" />
+        <button type="button" class="round round--mic" data-mic aria-label="Speak your question"><i data-icon="mic"></i></button>
+        <button type="submit" class="round round--send" aria-label="Send"><i data-icon="send"></i></button>
+      </form>
+
+      <p class="hint">Or pick an example:</p>
+      <div class="chips" id="exampleChips"></div>
+
+      <div class="themes">
+        <h2>Or browse innovations by theme</h2>
+        <div class="theme-grid" id="themeGrid"></div>
+      </div>
+
+      <p class="disclaimer"><i data-icon="info"></i>The assistant gives suggestions, not medical advice. Not sure? Talk to the care staff or the innovation team.</p>
+    </section>
+
+    <!-- CHAT VIEW -->
+    <section id="chatView" class="chat-layout" hidden>
+      <div class="chat-col">
+        <div class="chat-head">
+          <div>
+            <h1 class="chat-title">Chat with the assistant</h1>
+            <p class="chat-sub" id="chatStarted"></p>
+          </div>
+          <button class="btn btn--secondary" data-action="home">New chat</button>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <form class="composer" data-composer>
+          <label class="sr-only" for="chatInput">Type your answer or question</label>
+          <input id="chatInput" type="text" autocomplete="off" placeholder="Type your answer or question…" />
+          <button type="button" class="round round--mic" data-mic aria-label="Speak your answer"><i data-icon="mic"></i></button>
+          <button type="submit" class="round round--send" aria-label="Send"><i data-icon="send"></i></button>
+        </form>
+        <p class="small-note">Suggestions are not medical advice. If in doubt, talk to the care staff.</p>
+      </div>
+
+      <aside class="side">
+        <div class="panel">
+          <h2 class="panel-title"><i data-icon="bookmark" class="red"></i><span id="savedTitle">Saved innovations</span></h2>
+          <ul class="saved-list" id="savedList"></ul>
+          <p class="saved-empty" id="savedEmpty">Tap the bookmark on an innovation to save it here.</p>
+          <button class="btn btn--primary btn--block" id="requestSaved" hidden>Request a trial</button>
+        </div>
+        <div class="panel panel--teal">
+          <h2 class="panel-title">Prefer to talk to someone?</h2>
+          <p>The Vitalis innovation team is happy to think along with you and help you try an innovation.</p>
+          <p class="mail"><i data-icon="mail"></i><a href="mailto:info@vitalisgroep.nl">info@vitalisgroep.nl</a></p>
+          <button class="btn btn--yellow" data-action="request">Get in touch <i data-icon="arrow"></i></button>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title">How it works</h2>
+          <ol class="steps">
+            <li><span>1</span>Tell us what's going on</li>
+            <li><span>2</span>See innovations that fit</li>
+            <li><span>3</span>Request a trial</li>
+          </ol>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">Prototype for user testing — nothing you enter is sent or stored.</footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close"><i data-icon="x"></i></button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
