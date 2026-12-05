@@ -78,7 +78,7 @@ function addUser(text) {
 function botShell(inner) {
   const d = document.createElement('div');
   d.className = 'msg-bot';
-  d.innerHTML = `<div class="avatar">${icon('sparkles')}</div><div class="bubble">${inner}</div>`;
+  d.innerHTML = `<div class="avatar">${icon('person')}</div><div class="bubble">${inner}</div>`;
   $('#messages').appendChild(d);
   return d;
 }
@@ -471,6 +471,7 @@ $$('[data-composer]').forEach(form => form.addEventListener('submit', e => {
 $('#textSize').addEventListener('click', e => {
   const on = document.documentElement.classList.toggle('large');
   e.currentTarget.setAttribute('aria-pressed', on);
+  e.currentTarget.querySelector('.label').textContent = on ? 'Smaller text' : 'Larger text';
 });
 
 hydrateIcons();
