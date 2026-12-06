@@ -62,9 +62,12 @@ function resetApp() {
 }
 
 /* ---------- chat rendering ---------- */
+// The messages list is its own scroll box: jump it to the newest message.
 function scrollToBottom() {
-  const last = $('#messages').lastElementChild;
-  if (last) last.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  requestAnimationFrame(() => {
+    const box = $('#messages');
+    box.scrollTo({ top: box.scrollHeight, behavior: 'smooth' });
+  });
 }
 function addUser(text) {
   const d = document.createElement('div');
