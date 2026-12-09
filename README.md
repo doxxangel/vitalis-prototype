@@ -19,12 +19,4 @@ The "How does it work?" texts are prototype copy, so check them with the Vitalis
 ## Run locally
 Open `index.html` in a browser, or run `npx serve .` in this folder.
 
-## Deploy on Vercel
-**Option A – via GitHub (easiest to update later)**
-1. Create a new GitHub repository and upload these files (the files themselves, not the folder around them).
-2. Go to vercel.com → Add New → Project → import the repository.
-3. Framework Preset: **Other**. Leave Build Command and Output Directory empty. Click **Deploy**.
 
-**Option B – via the command line**
-1. Install Node.js, then in this folder run: `npx vercel`
-2. Log in, accept the defaults, and Vercel gives you a link. Use `npx vercel --prod` for the final link.
